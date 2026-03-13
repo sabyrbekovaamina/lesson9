@@ -1,0 +1,216 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* ! header */
+
+.header {
+  display: flex;
+  gap: 50px;
+  justify-content: end;
+  margin-top: 30px;
+  width: 100%;
+  max-width: 1300px;
+}
+
+header h3 {
+  font-weight: 500;
+  font-size: 25px;
+  color: rgba(0, 0, 0, 0.829);
+}
+
+/* ! main */
+
+.main {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 150px;
+  margin-left: 90px;
+}
+
+.main-text h1 {
+  font-size: 50px;
+  color: #21243d;
+  font-weight: 700;
+}
+
+.main-text p {
+  width: 800px;
+  font-size: 25px;
+  font-weight: 100;
+  color: #21243bd9;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.main-text button {
+  width: 215px;
+  height: 55px;
+  background-color: #ff6464;
+  border-radius: 3px;
+  font-size: 23px;
+  color: #ffffff;
+  border: none;
+}
+
+.main-img img {
+  width: 330px;
+}
+
+/*! posts */
+
+.posts-tema h4 {
+  margin-left: 90px;
+  margin-top: 90px;
+  padding-top: 40px;
+  padding-bottom: 25px;
+  font-size: 30px;
+  font-weight: 100;
+}
+
+.posts {
+  margin-left: 90px;
+  display: flex;
+}
+
+#posts {
+  background-color: #edf7fa;
+  width: 100%;
+  height: 610px;
+}
+
+.posts {
+  display: flex;
+  justify-content: space-between;
+}
+
+.top {
+  width: 580px;
+  height: 450px;
+  background-color: white;
+  margin-top: 20px;
+  padding-top: 30px;
+  padding-left: 30px;
+  border-radius: 10px;
+}
+
+.top h2 {
+  font-size: 33px;
+  font-weight: 700;
+  color: #21243d;
+  line-height: 50px;
+}
+
+.top-2 {
+  display: flex;
+  gap: 25px;
+  line-height: 95px;
+}
+
+.top-2 h5 {
+  font-size: 24px;
+  font-weight: 100;
+  color: #21243d;
+}
+
+.top p {
+  font-size: 25px;
+  line-height: 40px;
+  font-weight: 100;
+  color: #1d203aca;
+}
+
+/* ! works */
+
+.works {
+  display: flex;
+  margin-left: 90px;
+  margin-top: 45px;
+  gap: 20px;
+  line-height: 2;
+}
+
+.works-text h2 {
+  font-size: 34px;
+  color: #21243d;
+}
+
+.works-text p {
+  font-size: 22px;
+  line-height: 1.5;
+  margin-top: 18px;
+  font-weight: 100;
+  color: #21243dd5;
+}
+
+.text {
+  display: flex;
+  gap: 40px;
+  font-size: 28px;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.text button {
+  width: 80px;
+  height: 30px;
+  border-radius: 20px;
+  font-size: 20px;
+  background-color: #142850;
+  color: #f2f2f2;
+  font-weight: 1000;
+  border: none;
+}
+
+.text h5 {
+  font-weight: 200;
+  color: #0f1e3ba1;
+}
+
+.works-img img {
+  width: 320px;
+}
+
+hr {
+  margin-top: 15px;
+  font-weight: 800;
+}
+
+.works-tema {
+  font-size: 28px;
+  margin-left: 100px;
+  margin-top: 40px;
+  color: #21222dc9;
+}
+
+/*! footer */
+
+#footer {
+  height: 150px;
+}
+
+.images {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 200px;
+  gap: 30px;
+}
+
+.text h6 {
+  font-size: 20px;
+  margin: auto;
+  margin-top: 20px;
+  font-weight: 100;
+  color: #21243dda;
+}
